@@ -160,7 +160,7 @@ jobs:
           path: bin
           merge-multiple: true
 
-      - uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
+      - uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
         with:
           role-to-assume: ${{ secrets.AWS_SIGN_ROLE }}
           aws-region: ${{ secrets.AWS_REGION }}
@@ -295,7 +295,7 @@ jobs:
           path: bin
           merge-multiple: true
 
-      - uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
+      - uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
         with:
           role-to-assume: ${{ secrets.AWS_SIGN_ROLE }}
           aws-region: ${{ secrets.AWS_REGION }}
@@ -491,7 +491,7 @@ jobs:
           [ "$(find . -type f | wc -l)" -eq "$(wc -l < "$RUNNER_TEMP/staged.sha256")" ]
 
       # Credentials come last: every later step runs only this repository's code and the AWS CLI.
-      - uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
+      - uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
         with:
           role-to-assume: ${{ secrets.AWS_PUBLISH_ROLE }}
           aws-region: ${{ secrets.AWS_REGION }}
